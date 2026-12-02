@@ -1,0 +1,37 @@
+package-lock.json
+  s_e798e8ac4bf858::t_21969841c1032a 13,2834-2839,3232-3243
+package.json
+  s_e798e8ac4bf858::t_56eed8f6409d25 57
+src/App.jsx
+  s_e798e8ac4bf858::t_1a636f2e8f5852 1,14-15,17-28,34-43,67-68,71-75,118-135
+src/ProtobufDisplay.jsx
+  s_e798e8ac4bf858::t_8d6b9a830b11dd 7
+src/SchemaDisplay.jsx
+  s_e798e8ac4bf858::t_f660c7590a2681 1-108
+src/SchemaDisplay.test.jsx
+  s_e798e8ac4bf858::t_5df20bd99dd1e6 1-102
+src/SchemaInput.jsx
+  s_e798e8ac4bf858::t_e0c187e004705e 1-67
+src/protoSchema.js
+  s_e798e8ac4bf858::t_4b2c2f957e28ab 1-42
+src/schemaDecoder.js
+  s_e798e8ac4bf858::t_2ac172b2231603 1-204
+src/schemaDecoder.test.js
+  s_e798e8ac4bf858::t_f654537762898f 1-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0fbce981cb53d1db4121f0b1d04e6ce13d3fd4ef",
+  "prompts": {},
+  "sessions": {
+    "s_e798e8ac4bf858": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c786262f-57b4-4c83-897a-9a74623da22a",
+        "model": "unknown"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
