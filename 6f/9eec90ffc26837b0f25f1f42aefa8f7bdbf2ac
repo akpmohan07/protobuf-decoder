@@ -1,0 +1,21 @@
+src/App.jsx
+  s_033fd22a1bb907::t_71d2a7abb351f9 26-28
+src/SchemaDisplay.test.jsx
+  s_033fd22a1bb907::t_ded4f7128922b9 61,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6f9eec90ffc26837b0f25f1f42aefa8f7bdbf2ac",
+  "prompts": {},
+  "sessions": {
+    "s_033fd22a1bb907": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_033fd22a1bb907",
+        "model": "unknown"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
