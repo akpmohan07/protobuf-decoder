@@ -1,0 +1,33 @@
+LICENSE.txt
+  s_e798e8ac4bf858::t_be137e8cea23c2 1-64
+assets/brand-icons-Cu_C0hZ4.svg
+  s_e798e8ac4bf858::t_9a3855f625d31f 1-1008
+assets/icons-RwhydX30.svg
+  s_e798e8ac4bf858::t_1700f32ebd4258 1-1518
+assets/index-5XxwiWYM.css
+  s_e798e8ac4bf858::t_24ece25a7f802a 1-346
+assets/index-CUy-pRul.js
+  s_e798e8ac4bf858::t_f11eb2bd6eaa10 1-85
+assets/index-CUy-pRul.js.map
+  s_e798e8ac4bf858::t_c880773480c597 1
+assets/outline-icons-BfdLr8tr.svg
+  s_e798e8ac4bf858::t_a9450a0805baa8 1-366
+index.html
+  s_e798e8ac4bf858::t_d16ce58543b9d4 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6007eee66d4e6a6dec50e22af37a965bab93b8a0",
+  "prompts": {},
+  "sessions": {
+    "s_e798e8ac4bf858": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c786262f-57b4-4c83-897a-9a74623da22a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
