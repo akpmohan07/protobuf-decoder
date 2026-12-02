@@ -1,4 +1,4 @@
-import React, { Fragment, useState } from "react";
+import React, { Fragment, useMemo, useState } from "react";
 import {
   Checkbox,
   Container,
@@ -11,12 +11,36 @@ import {
 import { parseInput, bufferToPrettyHex } from "./hexUtils";
 import "./App.css";
 import ProtobufDisplay from "./ProtobufDisplay";
+import SchemaDisplay from "./SchemaDisplay";
+import SchemaInput from "./SchemaInput";
 import { decodeProto } from "./protobufDecoder";
+import { parseSchema } from "./protoSchema";
+
+function readSchema(text) {
+  if (!text.trim()) {
+    return { messages: {} };
+  }
+  try {
+    return { messages: parseSchema(text) };
+  } catch (err) {
+    return { messages: {}, error: err.message };
+  }
+}
 
 function App() {
   const [hex, setHex] = useState("");
   const [parseDelimited, setParseDelimited] = useState(false);
   const [hexBuffer, setHexBuffer] = useState("");
+  const [useSchema, setUseSchema] = useState(false);
+  const [protoText, setProtoText] = useState("");
+  const [selectedMessage, setSelectedMessage] = useState("");
+
+  const schema = useMemo(() => readSchema(protoText), [protoText]);
+  const messageNames = Object.keys(schema.messages);
+  const messageName = schema.messages[selectedMessage]
+    ? selectedMessage
+    : messageNames[0];
+  const messageType = useSchema && schema.messages[messageName];
 
   const onHexChanged = e => {
     setHex(e.target.value);
@@ -40,10 +64,15 @@ function App() {
     }
   };
 
-  const result = hexBuffer ? (
+  const decoded = hexBuffer ? decodeProto(hexBuffer, parseDelimited) : null;
+  const result = decoded ? (
     <Fragment>
       <Header as="h2">Result</Header>
-      <ProtobufDisplay value={decodeProto(hexBuffer, parseDelimited)} />
+      {messageType ? (
+        <SchemaDisplay value={decoded} type={messageType} />
+      ) : (
+        <ProtobufDisplay value={decoded} />
+      )}
     </Fragment>
   ) : null;
 
@@ -86,6 +115,24 @@ function App() {
             checked={parseDelimited}
           />
         </Form.Group>
+        <Form.Group>
+          <Checkbox
+            label="use a .proto file to show field names and types"
+            data-testid="use-schema-checkbox"
+            onChange={(evt, data) => setUseSchema(data.checked)}
+            checked={useSchema}
+          />
+        </Form.Group>
+        {useSchema ? (
+          <SchemaInput
+            text={protoText}
+            onTextChange={setProtoText}
+            messages={messageNames}
+            error={schema.error}
+            message={messageName}
+            onMessageChange={setSelectedMessage}
+          />
+        ) : null}
         <Form.Button primary fluid onClick={onSubmit} data-testid="decode-button">
           Decode
         </Form.Button>
