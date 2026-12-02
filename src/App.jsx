@@ -152,7 +152,9 @@ function App() {
       <Divider />
       <p>
         Made by pawitp. Contribute on{" "}
-        <a href="https://github.com/pawitp/protobuf-decoder">GitHub</a>.
+        <a href="https://github.com/pawitp/protobuf-decoder">GitHub</a>. This is
+        a <a href="https://github.com/akpmohan07/protobuf-decoder">modified copy</a>{" "}
+        with type choices and .proto support. <a href="LICENSE.txt">License</a>.
       </p>
     </Container>
   );
