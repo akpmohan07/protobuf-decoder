@@ -1,0 +1,21 @@
+src/App.jsx
+  s_e798e8ac4bf858::t_e725eebcfc9cd1 155-157
+public/LICENSE.txt
+  s_e798e8ac4bf858::t_43a0d1f82d4da8 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7e1b4b86dbd0ad7ecc04c46cf4eebf0115aa4199",
+  "prompts": {},
+  "sessions": {
+    "s_e798e8ac4bf858": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c786262f-57b4-4c83-897a-9a74623da22a",
+        "model": "unknown"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}

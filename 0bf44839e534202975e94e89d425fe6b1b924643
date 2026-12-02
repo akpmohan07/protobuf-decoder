@@ -1,0 +1,27 @@
+src/App.jsx
+  s_e798e8ac4bf858::t_874915a2ae07c0 20,34-36,50-53
+src/ProtobufPart.jsx
+  s_e798e8ac4bf858::t_f860d08a7b25b8 1,3,7,53-62,66,68,70,72,74,78-95,98,100-121,127
+src/protobufPartDecoder.jsx
+  s_e798e8ac4bf858::t_0c13e7c3fc31eb 4,73-96
+src/protobufPartDecoder.test.js
+  s_e798e8ac4bf858::t_70702e7aea25b3 5-6,109-138
+src/ProtobufPart.test.jsx
+  s_e798e8ac4bf858::t_f77cd962fed144 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0bf44839e534202975e94e89d425fe6b1b924643",
+  "prompts": {},
+  "sessions": {
+    "s_e798e8ac4bf858": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c786262f-57b4-4c83-897a-9a74623da22a",
+        "model": "unknown"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
